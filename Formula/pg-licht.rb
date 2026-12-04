@@ -1,8 +1,8 @@
 class PgLicht < Formula
   desc "PostgreSQL MCP server for schema exploration over JSON-RPC 2.0"
   homepage "https://github.com/sqlambda/pg_licht"
-  url "https://github.com/sqlambda/pg_licht/archive/refs/tags/v4.8.0.tar.gz"
-  sha256 "b06ead7cdf6aa28895c04cab7ef5b265d16b1249a81aa08b1fce521089156155"
+  url "https://github.com/sqlambda/pg_licht/archive/refs/tags/v4.9.0.tar.gz"
+  sha256 "6517f9241d8096cd3f9eaadafb38e2034582355766013c35115be760faabb0ae"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
